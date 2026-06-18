@@ -1,0 +1,3 @@
+{
+  "connectionString": "mongodb+srv://testuser:test1234@cluster0.qey3lxi.mongodb.net/notesapp"
+}

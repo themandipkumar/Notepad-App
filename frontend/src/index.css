@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+  }
+  body {
+    background: #383838;
+    color: aliceblue;
+  }
+    
+}
+
+@theme {
+  --color-primary: #2b85ff;
+  --color-secondary: #EF863E;
+}
+
+
+@layer components {
+    .input-box {
+        @apply w-full text-sm bg-transparent border-[1.5px] rounded mt-2 px-5 py-3 outline-none;
+    }
+    .btn-primary {
+        @apply w-full text-sm text-white p-2 rounded bg-primary mt-4 cursor-pointer
+
+    }
+
+    .icon-btn {
+      @apply text-xl text-slate-300 cursor-pointer hover:text-primary
+    }
+  }
